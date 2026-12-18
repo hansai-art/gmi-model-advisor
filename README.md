@@ -66,3 +66,7 @@ collector 只 GET 官方讀取端點，拒絕重定向，HTTP/schema/空資料�
 ASL 資料需署名；API 自動更新需要合適方案，不可用免費 evaluation tier 建立定時抓榜。套件只提供研究流程與原創工具，不授予第三方資料使用權、不重製榜單。其他評測也有各自條款；不混加不同分數量尺。
 
 文件入口核對日期：2026-10-06 UTC。資料與供應皆會改變，套件不保存靜態「今日冠軍」。
+
+---
+
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
